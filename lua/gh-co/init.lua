@@ -71,7 +71,8 @@ M.who = function()
     str = str .. " " .. owner
   end
 
-  print(str)
+  -- print(str)
+  return str
 end
 
 M.whos = function()
